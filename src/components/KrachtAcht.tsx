@@ -10,9 +10,9 @@ export default function KrachtAcht() {
           fill
           sizes="100vw"
           className="object-cover"
-          style={{ mixBlendMode: 'overlay', objectPosition: 'center center', opacity: 0.75 }}
+          style={{ objectPosition: 'center center' }}
         />
-        <div className="absolute inset-0 bg-olive-dark/80" />
+        <div className="absolute inset-0 bg-olive-dark/60" />
       </div>
 
       <div className="container relative z-10 mx-auto max-w-6xl">
@@ -48,7 +48,7 @@ export default function KrachtAcht() {
             </p>
           </div>
 
-          <div className="self-center border border-[#a0b551] bg-white/10 p-8 md:p-10">
+          <div className="self-center py-4 md:py-6 lg:pl-4">
             <h3
               className="text-xl uppercase tracking-widest"
               style={{ color: '#c9d88e', fontFamily: 'Mundial-DemiBold, Mundial, sans-serif', fontWeight: 600 }}
