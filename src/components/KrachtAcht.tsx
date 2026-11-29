@@ -1,7 +1,21 @@
+import Image from 'next/image'
+
 export default function KrachtAcht() {
   return (
-    <section id="kracht-acht" className="bg-olive-dark px-6 py-16 text-[#ecf0dc] md:px-16 md:py-24 lg:px-24">
-      <div className="container mx-auto max-w-6xl">
+    <section id="kracht-acht" className="relative overflow-hidden bg-olive-dark px-6 py-16 text-[#ecf0dc] md:px-16 md:py-24 lg:px-24">
+      <div className="absolute inset-0" aria-hidden="true">
+        <Image
+          src="/images/DSCF3746.jpg"
+          alt=""
+          fill
+          sizes="100vw"
+          className="object-cover"
+          style={{ mixBlendMode: 'overlay', objectPosition: 'center center', opacity: 0.75 }}
+        />
+        <div className="absolute inset-0 bg-olive-dark/80" />
+      </div>
+
+      <div className="container relative z-10 mx-auto max-w-6xl">
         <div className="grid gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-24">
           <div className="max-w-2xl">
             <p
