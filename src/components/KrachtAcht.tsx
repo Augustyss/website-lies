@@ -43,7 +43,7 @@ export default function KrachtAcht() {
             </h3>
             <dl className="mt-8 space-y-6">
               <div className="border-b border-[#ecf0dc]/30 pb-6">
-                <dt className="text-sm uppercase tracking-wider text-[#c9d88e]">Start</dt>
+                <dt className="text-sm uppercase tracking-wider text-[#c9d88e]">Eerste volgende reeks start op</dt>
                 <dd className="mt-2 text-xl md:text-2xl">Maandag 18 januari 2027</dd>
               </div>
               <div className="border-b border-[#ecf0dc]/30 pb-6">
@@ -51,8 +51,8 @@ export default function KrachtAcht() {
                 <dd className="mt-2 text-xl md:text-2xl">8 weken · 19.45 – 21.15 uur</dd>
               </div>
               <div>
-                <dt className="text-sm uppercase tracking-wider text-[#c9d88e]">Bijdrage</dt>
-                <dd className="mt-2 text-xl md:text-2xl">€305 voor de volledige reeks</dd>
+                <dt className="text-sm uppercase tracking-wider text-[#c9d88e]">Prijs</dt>
+                <dd className="mt-2 text-xl md:text-2xl">€350 voor de volledige reeks</dd>
               </div>
             </dl>
 
