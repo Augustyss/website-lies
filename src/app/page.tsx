@@ -7,6 +7,7 @@ import VoorWie from '@/components/VoorWie'
 import VoorWat from '@/components/VoorWat'
 import Vragen from '@/components/Vragen'
 import YogaMeditatie from '@/components/YogaMeditatie'
+import KrachtAcht from '@/components/KrachtAcht'
 import Praktisch from '@/components/Praktisch'
 import SmoothScroll from '@/components/SmoothScroll'
 
@@ -37,6 +38,7 @@ export default function Home() {
       />
       <Vragen />
       <YogaMeditatie />
+      <KrachtAcht />
       <Praktisch />
     </main>
   )

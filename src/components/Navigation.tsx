@@ -11,6 +11,7 @@ const navItems = [
   { label: 'Voor wat', href: '#voor-wat' },
   { label: 'Vragen', href: '#vragen' },
   { label: 'Yoga & meditatie', href: '#yoga-meditatie' },
+  { label: 'Kracht Acht', href: '#kracht-acht' },
   { label: 'Praktisch', href: '#praktisch' },
 ]
 
