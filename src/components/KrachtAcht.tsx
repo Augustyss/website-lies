@@ -5,7 +5,7 @@ export default function KrachtAcht() {
     <section id="kracht-acht" className="relative overflow-hidden bg-olive-dark px-6 py-16 text-[#ecf0dc] md:px-16 md:py-24 lg:px-24">
       <div className="absolute inset-0" aria-hidden="true">
         <div className="absolute inset-0 bg-olive-dark" />
-        <div className="absolute inset-0" style={{ mixBlendMode: 'overlay', opacity: 0.4 }}>
+        <div className="absolute inset-0" style={{ mixBlendMode: 'overlay', opacity: 0.3 }}>
           <Image
             src="/images/DSCF3746.jpg"
             alt=""
