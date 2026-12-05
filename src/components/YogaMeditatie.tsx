@@ -53,9 +53,9 @@ export default function YogaMeditatie() {
                 </p>
                 <p className="mt-3 leading-relaxed">Reeksen · €15 per les</p>
                 <ul className="mt-4 space-y-1.5 leading-relaxed">
-                  <li>Maandag 18:30 - 19:30</li>
-                  <li>Dinsdag 08:00 - 09:00</li>
-                  <li>Donderdag 08:30 - 09:30</li>
+                  <li>Maandag 18:30 - 19:30 uur</li>
+                  <li>Dinsdag 08:00 - 09:00 uur</li>
+                  <li>Donderdag 08:30 - 09:30 uur</li>
                 </ul>
               </div>
 
